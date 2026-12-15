@@ -2,7 +2,7 @@
 //  BASE DE DATOS DE LA TIENDA - solo edita este archivo
 // ============================================================
 const CONFIG = {
-  whatsapp: "",        // <-- TU NÚMERO aquí, con 505 y sin espacios. Ej: "505XXXXXXXX"
+  whatsapp: "50583694022",        // <-- TU NÚMERO aquí, con 505 y sin espacios. Ej: "505XXXXXXXX"
   icono: "logo.png"    // <-- TU ICONO: guarda la imagen junto a index.html y escribe su nombre
 };
 
